@@ -26,7 +26,7 @@ func _input(event: InputEvent) -> void:
 
 func _spawn_bullet() -> void:
 	
-	for i in range(1):
+	for i in range(-1, 2):
 		var bullet = bullet_scene.instantiate()
 		add_child(bullet)
 		bullet.global_transform = global_transform 
